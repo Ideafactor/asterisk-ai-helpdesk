@@ -1,0 +1,13 @@
+# IT Helpdesk Memory
+
+## Infrastructure map
+
+- payment-web: 10.0.10.21
+- payment-api: 10.0.10.22
+- payment-db: 10.0.10.31
+
+## Operating policy
+
+- Read-only diagnostics may run automatically.
+- Restart, deploy, delete, or write actions require caller approval.
+- The caller approves phone actions by pressing DTMF 1.
